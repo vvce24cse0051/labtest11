@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         REGISTRY = "localhost:5000"
-        IMAGE_NAME = "abh-app"
+        IMAGE_NAME = "registry:2"
     }
 
     stages {
